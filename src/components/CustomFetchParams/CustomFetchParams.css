@@ -1,0 +1,59 @@
+.users-page {
+  min-height: 100vh;
+  padding: 12px clamp(12px, 2vw, 28px) 32px;
+  color: #111;
+  background: #212529;
+}
+
+.users-page__title {
+  margin: 0 0 12px;
+  color: #fff;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.users-page__loading {
+  display: flex;
+  min-height: 220px;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #fff;
+}
+
+.users-page__loading .spinner-border {
+  color: #0d6efd;
+}
+
+.users-page__table-wrap {
+  overflow: hidden;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.users-table {
+  margin: 0;
+  color: #111;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.users-table > thead th {
+  white-space: nowrap;
+}
+
+.users-table__detail-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #0645ff;
+  font-size: 1.45rem;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.users-table__detail-link:hover {
+  color: #002fbd;
+}
